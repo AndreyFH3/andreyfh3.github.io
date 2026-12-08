@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e1e2d6">
+  <meta name="description" content="Андрей Лихницкий — Unity / C# разработчик. Gravity Guardians, инди-игры на WebGL и технические прототипы.">
+  <title>Андрей Лихницкий — Unity / C# Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell top">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span>AndreyFH3</a>
+    <nav aria-label="Основная навигация">
+      <a href="#work">Проекты</a>
+      <a href="#stack">Стек</a>
+      <a href="#about">Обо мне</a>
+    </nav>
+    <div class="header-contacts" aria-label="Контакты">
+      <a class="button dark" href="https://t.me/andreyfh3">Telegram <span aria-hidden="true">↗</span></a>
+      <a class="button outline" href="mailto:andrey.likhnitskiy@gmail.com">Почта</a>
+    </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="label kicker">Unity / C# Developer</p>
+        <h1 id="name">Андрей<br>Лихницкий<span>.</span></h1>
+        <p class="intro">Делаю мобильные и браузерные игры. Разрабатываю игровые системы, интерфейсы и инструменты для команды. Реализую серверную логику и интегрирую её с клиентом Unity.</p>
+        <div class="actions">
+          <a class="button dark" href="assets/andrey-likhnitskiy-cv.pdf">Резюме PDF <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/hero.webp" alt="Робот на парящем острове с гоночной машиной и оборонительной башней" width="1536" height="1024" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="work shell" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Проекты<span>.</span></h2>
+        <a class="button outline github-button" href="https://github.com/AndreyFH3">Мой GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="label">Коммерческий проект <b>/</b> IceLavaRock</p>
+          <h3>Gravity<br>Guardians<span>.</span></h3>
+          <p>Мобильный автобаттлер. Один из двух разработчиков в команде из семи человек. Довёл игру вместе с командой до софт-лонча на Android и iOS и работал над ней после запуска.</p>
+          <div class="actions">
+            <a class="button bright" href="https://apps.apple.com/ca/app/gravity-guards-science-idle/id6593686824" target="_blank" rel="noopener">App Store ↗</a>
+            <a class="button light-outline" href="https://play.google.com/store/apps/details?id=com.icelavarock.GravityGuardians">Google Play ↗</a>
+            <a class="text-link" href="https://gravityguardians.com/">Сайт игры ↗</a>
+          </div>
+        </div>
+        <div class="feature-detail">
+          <dl class="metrics">
+            <div><dt>3+ года</dt><dd>коммерческой разработки</dd></div>
+            <div><dt>100+</dt><dd>ошибок исправил после выпуска</dd></div>
+            <div><dt>−15%</dt><dd>размер сборки, с 200 до 170 МБ</dd></div>
+          </dl>
+        </div>
+        <details class="contribution">
+          <summary>Мой вклад в Gravity Guardians</summary>
+          <div class="contribution-grid">
+            <div><h4>Игровые системы</h4><p>Разработал квесты и миссии прогрессии, эволюцию героев, лабораторию и дерево технологий. Переработал систему квизов и экзаменов, реализовал диалоги и послебоевые экраны.</p></div>
+            <div><h4>Клиент и бэкенд</h4><p>Разработал клиентскую и серверную части кланов с заданиями, магазином и чатом. Реализовал облачные сохранения на PlayFab и Azure Functions. Участвовал в переходе на собственный бэкенд проекта.</p></div>
+            <div><h4>Онбординг и аналитика</h4><p>Переработал сценарий первого запуска и добавил трекинг его шагов. Реализовал клиентскую часть A/B-тестов с назначением варианта на сервере. Объединил Firebase Analytics, Amplitude и devtodev через единый API.</p></div>
+            <div><h4>Монетизация и LiveOps</h4><p>Сделал офферы героев с пробным боем, таймером и оплатой через IAP и YooKassa. Добавил защиту от повторной покупки и продажи по истёкшей цене, а также аналитику воронки.</p></div>
+            <div><h4>Инструменты команды</h4><p>Сделал редактор туториалов с проверкой конфигураций и автотестами, чтобы геймдизайнеры меняли обучение самостоятельно. Добавил граф дерева технологий, инструменты QA и окно диагностики аналитики с экспортом CSV/JSON.</p></div>
+            <div><h4>Интерфейс и стабильность</h4><p>Создавал анимации и кат-сцены на DOTween и UniTask, локализовал UI на шесть языков. Добавил диагностику стека окон. Оптимизировал бой через пул объектов, а сборку — через Addressables и сжатие ресурсов.</p></div>
+          </div>
+        </details>
+      </article>
+      <div class="subhead"><h3>Инди-игры и прототипы</h3></div>
+      <div class="projects">
+        <article class="project">
+          <img src="assets/cozy.webp" alt="" width="768" height="512" loading="lazy">
+          <div class="project-body">
+            <p class="label">WebGL <b>/</b> Яндекс Игры</p>
+            <h4>Cozy Clicker</h4>
+            <p>Выпустил кликер с 15+ игровыми системами на Zenject и MVP. Реализовал престиж, задания и офлайн-доход, подключил облачные сохранения, рекламу и восстановление покупок.</p>
+            <div class="actions"><a class="button dark" href="https://yandex.ru/games/app/uiutnyi-kliker-551383" aria-label="Играть в Cozy Clicker">Играть ↗</a><a class="button outline" href="https://github.com/AndreyFH3/BadBoyClicker" aria-label="Код Cozy Clicker">Код ↗</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/car.webp" alt="" width="768" height="512" loading="lazy">
+          <div class="project-body">
+            <p class="label">WebGL <b>/</b> Архив</p>
+            <h4>TheCarGame</h4>
+            <p>Ранняя аркадная гонка с заездами на время, дрифтом и прокачкой. Сделал импорт и экспорт трасс в JSON и подключил GamePush. Игра снята с площадок, исходники доступны на GitHub.</p>
+            <div class="actions"><a class="button outline" href="https://github.com/AndreyFH3/TheCarGame" aria-label="Код TheCarGame">Код ↗</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/tower.webp" alt="" width="768" height="512" loading="lazy">
+          <div class="project-body">
+            <p class="label">Windows <b>/</b> Игровое демо</p>
+            <h4>Tower Defence Lite</h4>
+            <p>Разработал волны врагов, строительство и улучшение башен, экономику и прогрессию миссий. Использовал фабрики Zenject и настройки баланса в ScriptableObject. Проверил Windows-сборку.</p>
+            <div class="actions"><a class="button outline" href="https://github.com/AndreyFH3/TowerDefence" aria-label="Код Tower Defence Lite">Код ↗</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/overdrive.webp" alt="" width="768" height="512" loading="lazy">
+          <div class="project-body">
+            <p class="label">Unity <b>/</b> Технический прототип</p>
+            <h4>OverDrive</h4>
+            <p>Вынес правила заезда в C#-класс без зависимостей от Unity. Использовал Zenject для зависимостей сцен, Addressables для загрузки трассы и машин, WheelCollider и Cinemachine для управления и камеры.</p>
+            <div class="actions"><a class="button outline" href="https://github.com/AndreyFH3/OverDrive" aria-label="Код OverDrive">Код ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="stack" id="stack" aria-labelledby="stack-title">
+      <div class="shell">
+        <h2 id="stack-title">Технологии<span>.</span></h2>
+        <div class="stack-grid">
+          <article><h3>Игровой клиент</h3><ul><li>Unity</li><li>C#</li><li>uGUI</li><li>DOTween</li><li>UniTask</li><li>Addressables</li></ul></article>
+          <article><h3>Архитектура и инструменты</h3><ul><li>Zenject</li><li>MVP</li><li>ScriptableObject</li><li>Unity Editor</li><li>Git</li></ul></article>
+          <article><h3>Бэкенд и SDK</h3><ul><li>PlayFab</li><li>Azure Functions</li><li>REST API</li><li>Firebase Analytics</li><li>Crashlytics</li><li>GamePush</li><li>SDK Яндекс Игр</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <h2 id="about-title">Обо мне<span>.</span></h2>
+        <div class="profile">
+          <div class="profile-portrait">
+            <img src="assets/andrey-likhnitskiy-portrait.jpg" alt="Андрей Лихницкий" width="640" height="640" loading="lazy">
+          </div>
+          <div class="profile-copy">
+            <h3>Андрей Лихницкий</h3>
+            <p class="profile-role">Unity / C# разработчик · Новосибирск, UTC+7</p>
+            <p>Работал над мобильной игрой в небольшой команде и самостоятельно выпускал WebGL-игры. Могу вести задачу от игровой логики до серверной интеграции и разбирать проблемы после релиза.</p>
+            <dl class="profile-facts">
+              <div><dt>Как работаю</dt><dd>Проектирую и реализую фичи на C# в Unity: разбираюсь в существующем коде, продумываю, как новая логика в него впишется, и проверяю её в игре. Пишу код сам или подключаю Claude Code и Codex к реализации, рефакторингу и ревью. В обоих случаях сам разбираю изменения, проверяю игровые сценарии и отлавливаю регрессии.</dd></div>
+              <div><dt>Образование</dt><dd>СибГУТИ, 2019–2023. Направление 09.03.02 «Информационные системы и технологии», профиль «Информационные технологии в медиаиндустрии».</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="contact-strip">
+          <h3>Обсудим проект?</h3>
+          <div class="contact-options">
+            <div class="actions">
+              <a class="button dark" href="https://t.me/andreyfh3">Написать в Telegram ↗</a>
+              <a class="button outline" href="mailto:andrey.likhnitskiy@gmail.com">Написать на почту</a>
+            </div>
+            <p class="contact-email">andrey.likhnitskiy@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><strong>AndreyFH3</strong><a class="text-link" href="#top">Наверх ↑</a></footer>
+</body>
+</html>
